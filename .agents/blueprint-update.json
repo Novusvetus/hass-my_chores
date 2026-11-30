@@ -1,0 +1,10 @@
+{
+  "identity": {
+    "domain": "my_chores",
+    "title": "My chores",
+    "prefix": "MyChores",
+    "owner": "Novusvetus",
+    "repository": "hass-my_chores",
+    "author": "Novusvetus / Marcel Rudolf"
+  }
+}

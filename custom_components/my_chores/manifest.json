@@ -1,0 +1,14 @@
+{
+  "domain": "my_chores",
+  "name": "My chores",
+  "codeowners": [
+    "@Novusvetus"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/Novusvetus/hass-my_chores",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Novusvetus/hass-my_chores/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
